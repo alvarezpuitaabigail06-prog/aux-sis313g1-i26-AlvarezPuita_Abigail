@@ -1,2 +1,3 @@
 Aclarar que lo mas facil y conveniente que vi fue poner las imagenes directamente con links por el motivo de que se me hacia moroso descargar una y otra imagen 
 sobre el punto de (sin framework) @media (max-width: 600px) no es un framework. Es una función propia de CSS para adaptar la página a diferentes tamaños de pantalla.
+tambien en style.css usea comentarios para separar y saber cual modificar si algo falla o si ya use una variable de nombre y no repetir
